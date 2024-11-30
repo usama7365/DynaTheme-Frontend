@@ -6,7 +6,6 @@
 .pnp.js
 .yarn/install-state.gz
 package-lock.json
-.env
 
 # testing
 /coverage
@@ -39,3 +38,4 @@ next-env.d.ts
 
 
 Yeh demo ha before api integration yeh hi video pari client ko bhejni thi lol waisay project para ha Sara kabhi session rakha to lazmi chala kr dikhaoun ga 
+config.bat
